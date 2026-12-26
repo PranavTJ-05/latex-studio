@@ -1,0 +1,434 @@
+/* The original Studio palette also applies to menus portalled outside the workspace. */
+.classic,
+body:has(.classic) :is(.popup, .settingsBox, .modal) {
+  --shell: white;
+  --strip: #f8f9fc;
+  --splitter: #e0e3eb;
+  --ink: #374158;
+  --primary: #6346e8;
+  --selection: #ece9ff;
+  --selected-ink: #5d43dc;
+  --focus: #7459ec;
+  --hover: #eef0f6;
+  --muted: #6e7991;
+  --bg: white;
+  --sub: var(--ink);
+  --fg: #182033;
+  --line: var(--splitter);
+  --soft: var(--strip);
+  color-scheme: light;
+  font:
+    500 13px/1.45 'Inter Variable',
+    sans-serif;
+  color: var(--ink);
+}
+.classic {
+  grid-template-rows: 62px minmax(0, 1fr) 32px;
+}
+.classic .projectHead {
+  height: 62px;
+  padding: 0 18px;
+  gap: 12px;
+  border-color: var(--line);
+}
+.classic .homeMark {
+  width: auto;
+  gap: 9px;
+  font-weight: 720;
+  font-size: 17px;
+  color: var(--fg);
+  letter-spacing: -0.65px;
+  padding: 0 14px 0 0;
+  border-right: 1px solid var(--line);
+  border-radius: 0;
+}
+.classic .homeMark:hover {
+  background: transparent;
+  color: var(--primary);
+}
+.classic .projectHead .upgrade {
+  display: none;
+}
+.classic .projectNameBtn {
+  font-size: 14px;
+  color: var(--fg);
+}
+.classic .topMenus button {
+  padding: 0 8px;
+}
+.classic .endBtns {
+  gap: 3px;
+}
+.classic .endBtns .share {
+  background: var(--selection);
+  color: var(--selected-ink);
+  border-radius: 7px;
+  height: 32px;
+}
+.classic .studioActions,
+.classic .saveActions,
+.studioStatus {
+  display: flex;
+  align-items: center;
+}
+.studioActions {
+  gap: 10px;
+}
+.classic .studioActions > div {
+  height: 36px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px #1413390d;
+}
+.classic .saveActions {
+  border: 1px solid var(--line);
+}
+.classic .studioActions button {
+  height: 100%;
+  padding: 0 12px;
+  font-weight: 600;
+  gap: 7px;
+}
+.classic .studioActions button:first-child {
+  width: auto;
+}
+.classic .studioActions button:last-child {
+  width: 30px;
+  padding: 0;
+  border-radius: 0 7px 7px 0;
+  border-left: 1px solid var(--line);
+}
+.classic .recompile button:last-child {
+  border-color: #ffffff45;
+}
+.classic .recompile:hover {
+  background: #563ad2;
+}
+.classic .recompile button:hover {
+  background: #ffffff12;
+}
+.classic .recompile svg {
+  width: 14px;
+}
+.classic .rail,
+.classic .sidebarHost {
+  background: var(--strip);
+}
+.classic .rail {
+  border-color: var(--line);
+  padding-top: 7px;
+}
+.classic .rail button {
+  color: #66738d;
+  border-radius: 6px;
+}
+.classic .rail [aria-selected='true'] {
+  color: var(--selected-ink);
+}
+.classic .rail [aria-selected='true']:after {
+  display: none;
+}
+.classic .panelTitle {
+  height: 44px;
+  border-bottom: 1px solid var(--line);
+}
+.classic .panelTitle button:first-child,
+.classic .panelTitle strong {
+  font-weight: 650;
+  color: var(--fg);
+}
+.classic .fileRow,
+.classic .outlineRows button {
+  height: 32px;
+  border-radius: 6px;
+}
+.classic .fileRow button,
+.classic .outlineRows button {
+  font-weight: 500;
+}
+.classic .fileRow.chosen button,
+.classic .outlineRows button.chosen {
+  font-weight: 600;
+}
+.classic .treeRows,
+.classic .outlineRows {
+  padding-top: 8px;
+}
+.classic .fileLabel {
+  gap: 8px;
+}
+.classic .fileRow:not(.chosen) svg {
+  color: var(--muted);
+}
+.classic .divider {
+  background: linear-gradient(to right, transparent 3px, var(--line) 3px 4px, transparent 4px);
+}
+.classic .divider.horizontal {
+  background: linear-gradient(transparent 2px, var(--line) 2px 3px, transparent 3px);
+}
+.classic .divider > button {
+  background: #d9dfeb;
+  color: #596981;
+}
+.classic .syncBtns {
+  border-radius: 8px;
+  box-shadow: 0 2px 6px #1820421a;
+}
+.classic .docTabs,
+.classic .pdfTools {
+  flex-basis: 45px;
+  border-bottom: 1px solid var(--line);
+}
+.classic .docTabs > div.current {
+  margin: 0;
+  height: 100%;
+  box-shadow: inset 0 2px var(--primary);
+  color: var(--selected-ink);
+  border-radius: 0;
+}
+.classic .docTabs button:first-child {
+  font:
+    500 13px 'Inter Variable',
+    sans-serif;
+}
+.classic .editorTools {
+  flex-basis: 40px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+}
+.classic .editorTools :is(.editingMode, .visualToggle) {
+  background: var(--hover);
+  color: var(--ink);
+}
+.classic .editorTools .visualToggle button[aria-pressed='true'] {
+  color: white;
+}
+.classic .editor.textmate,
+html:not(.dark) .classic .editor.followTheme {
+  --command: #6442cc;
+  --value: #b04b1c;
+  --comment: #398263;
+  --muted: #778097;
+  --fg: #182033;
+  --selected: #ece9ff;
+  --current-line: #faf8ff;
+  --gutter: white;
+}
+.classic .editor .cm-line {
+  padding: 0 10px;
+  background-image: none;
+}
+.classic .editor .cm-content {
+  padding-top: 13px;
+}
+.classic .pdfTools {
+  padding: 0 12px;
+  gap: 5px;
+  background: white;
+}
+.classic .pdfTitle {
+  color: var(--fg);
+  font-weight: 620;
+  font-size: 13px;
+}
+.classic .pdfTools .navPdf {
+  display: flex;
+}
+.classic .pdfTools .morePdf {
+  display: none;
+}
+.classic .pdfTools button {
+  font-size: 12px;
+}
+.classic .pdfPane .paper {
+  background: #e9ebf1;
+  scrollbar-color: #b7bfd0 #e9ebf1;
+  overflow: auto;
+  padding: 20px 16px 4px;
+}
+.classic .sheet {
+  box-shadow:
+    0 2px 9px #1920411c,
+    0 0 1px #1f215633;
+}
+.studioStatus {
+  gap: 8px;
+  padding: 0 14px;
+  border-top: 1px solid var(--line);
+  font-size: 11.5px;
+}
+.studioStatus svg {
+  width: 14px;
+  height: 14px;
+}
+.studioStatus svg:first-child {
+  color: #06986d;
+}
+body:has(.classic) .popup [role='group'] > div:not([role]) {
+  color: var(--muted);
+}
+body:has(.classic) .popup [role='separator'] {
+  background: var(--line);
+}
+body:has(.classic) .settingsBox .switch[aria-checked='false'] {
+  background: #9ba5ba;
+}
+body:has(.classic) .settingsBox .setting select {
+  border-color: #cdd3df;
+}
+@container pdf (max-width:465px) {
+  .classic .pdfTools .navPdf {
+    display: none;
+  }
+  .classic .pdfTools .morePdf {
+    display: flex;
+  }
+}
+@container pdf (max-width:280px) {
+  .classic .pdfTitle {
+    display: none;
+  }
+}
+@media (max-width: 1370px) {
+  .classic .endBtns span {
+    display: none;
+  }
+  .classic .endBtns button {
+    padding: 0 5px;
+  }
+}
+@media (max-width: 1150px) {
+  .classic .topMenus {
+    display: none;
+  }
+  .classic .compactMenus {
+    display: flex;
+  }
+}
+@media (max-width: 900px) {
+  .classic .homeMark span,
+  .classic .studioActions span {
+    display: none;
+  }
+}
+@media (max-width: 690px) {
+  .classic .projectHead {
+    padding: 0 6px;
+    gap: 4px;
+  }
+  .classic .homeMark {
+    padding: 0;
+  }
+  .classic .studioActions {
+    gap: 3px;
+  }
+  .classic .studioActions button {
+    padding: 0 6px;
+  }
+  .classic .studioStatus > span:not(.grow),
+  .classic .studioStatus i {
+    display: none;
+  }
+  .classic .projectNameBtn {
+    font-size: 12px;
+  }
+  .classic .projectNameBtn svg {
+    display: none;
+  }
+}
+
+/* Color mode is independent of panel layout and PDF inversion. */
+html.dark .classic,
+html.dark body:has(.classic) :is(.popup, .settingsBox, .modal) {
+  color-scheme: dark;
+  --shell: #191b26;
+  --strip: #1f2230;
+  --splitter: #363a4d;
+  --ink: #d1d6e8;
+  --fg: #f1f2fc;
+  --bg: var(--shell);
+  --muted: #a5afc8;
+  --primary: #7052ef;
+  --focus: #b29aff;
+  --hover: #30354b;
+  --selection: #393260;
+  --selected-ink: #c9bbff;
+}
+.classic .pdfTools {
+  background: var(--shell);
+}
+.dark .classic .rail button:not([aria-selected='true']) {
+  color: var(--muted);
+}
+.dark .classic .rail button[aria-selected='true'] {
+  color: var(--selected-ink);
+}
+.dark .classic .pdfPane .paper {
+  background: #10121b;
+  scrollbar-color: #4b516a #10121b;
+}
+.dark .classic .divider > button {
+  background: #34394f;
+  color: #ced6ee;
+}
+.dark .classic .homeMark:hover {
+  color: var(--selected-ink);
+}
+.dark .studioStatus svg:first-child {
+  color: #54d7a2;
+}
+.dark .classic .docTabs > div.current {
+  color: var(--selected-ink);
+}
+.dark .classic .editor.followTheme,
+.dark .classic .editor.midnight {
+  --bg: #191b26;
+  --gutter: #191b26;
+  --fg: #e4e7f5;
+  --muted: #8f9ab5;
+  --command: #b8a3ff;
+  --value: #ffb87f;
+  --comment: #74c6a9;
+  --current-line: #242839;
+  --selected: #443879;
+  --soft: #262b3c;
+}
+.dark .desktop .followTheme .visual-section,
+.desktop .midnight .visual-section {
+  color: #95c5ff;
+}
+.dark body:has(.classic) .settingsBox .setting select {
+  border-color: var(--splitter);
+}
+.dark body:has(.classic) .settingsBox .switch[aria-checked='false'] {
+  background: #525b76;
+}
+.desktop .themeSwitch,
+.dashboard .themeSwitch {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  justify-content: center;
+  flex: none;
+}
+body:has(.lightShell) :is(.popup, .settingsBox) {
+  color-scheme: light;
+  --shell: #fff;
+  --strip: #f4f6fa;
+  --ink: #1d2632;
+  --splitter: #cdd4de;
+  --muted: #536075;
+  --hover: #0001;
+}
+body:has(.lightShell) .opt:is([data-highlighted], [data-state='open']) {
+  color: white;
+}
+body:has(.lightShell) .popup [role='group'] > div:not([role]) {
+  color: var(--muted);
+}
+.lightShell .editorTools :is(.editingMode, .visualToggle) {
+  background: #d5dce7;
+  color: #263448;
+}
+.lightShell .visualToggle button[aria-pressed='true'] {
+  color: white;
+}
